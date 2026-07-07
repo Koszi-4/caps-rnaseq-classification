@@ -128,7 +128,7 @@ cross-validated accuracy on this dataset.
 
 **Georgios Zikos**
 Department of Biological Applications and Technologies, University of Ioannina
-Supervisor: Prof. Konstantinos Papaloukas · June 2026
+· June 2026
 
 ## License
 
